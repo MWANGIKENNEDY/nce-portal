@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/power-alarms/layout,_N_T_/power-alarms/page,_N_T_/power-alarms"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/power-alarms/__PAGE__",
+    "/power-alarms",
+    "/_index",
+    "/_head"
+  ]
+}

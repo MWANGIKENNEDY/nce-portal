@@ -1,0 +1,16 @@
+[00:00:06.002] Server  LOG      ✓ Ready in 4.5s
+[00:00:16.334] Server  LOG      ○ Compiling / ...
+[00:00:22.763] Browser WARN    Image with src "http://localhost:3000/vercel.svg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:06:42.255] Server  LOG      ✓ Compiled in 81ms
+[00:06:47.744] Server  LOG      ✓ Compiled in 63ms
+[00:06:55.548] Server  LOG      ✓ Compiled in 90ms
+[00:06:57.308] Server  LOG      ✓ Compiled in 73ms
+[00:07:17.273] Server  LOG      ✓ Compiled in 68ms
+[00:07:19.078] Server  LOG      ✓ Compiled in 71ms
+[00:07:31.458] Server  LOG      ✓ Compiled in 894ms
+[00:07:37.876] Server  LOG      ✓ Compiled in 42ms
+[00:07:57.741] Server  LOG      ✓ Compiled in 104ms
+[00:08:13.111] Server  LOG      ✓ Compiled in 156ms
+[00:08:18.115] Server  LOG      ✓ Compiled in 147ms
+[00:08:20.053] Server  LOG      ✓ Compiled in 107ms
+[00:15:34.624] Server  LOG      ✓ Compiled in 2.5s
